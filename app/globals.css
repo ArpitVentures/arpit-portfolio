@@ -1,17 +1,39 @@
 @import "tailwindcss";
 
 :root {
-  --background: #050505;
-  --foreground: #EDEDED;
+  --bg-void: #05070d;
+  --bg-surface: #0b1020;
+  --bg-surface-elevated: #10172d;
+  --border-subtle: #1c2433;
+  --border-accent: rgba(103, 232, 249, 0.42);
+
+  --text-primary: #e6edf7;
+  --text-muted: #8fa0b8;
+  --text-dim: #64748b;
+
+  --accent-cyan: #67e8f9;
+  --accent-emerald: #34d399;
+  --accent-violet: #a78bfa;
+
+  --aurora-gradient: linear-gradient(
+          135deg,
+          rgba(103, 232, 249, 0.16) 0%,
+          rgba(52, 211, 153, 0.11) 52%,
+          rgba(167, 139, 250, 0.14) 100%
+  );
+
+  --background: var(--bg-void);
+  --foreground: var(--text-primary);
 }
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background-color: var(--bg-void);
+  color: var(--text-primary);
   font-family: var(--font-inter), sans-serif;
   overflow-x: hidden;
 }
@@ -28,46 +50,130 @@ body {
   font-family: var(--font-mono), monospace;
 }
 
+.aurora-bg {
+  background-color: var(--bg-void);
+  background-image:
+          radial-gradient(
+                  ellipse 68% 46% at 14% 8%,
+                  rgba(103, 232, 249, 0.14),
+                  transparent 65%
+          ),
+          radial-gradient(
+                  ellipse 56% 42% at 86% 18%,
+                  rgba(167, 139, 250, 0.11),
+                  transparent 70%
+          ),
+          radial-gradient(
+                  ellipse 64% 48% at 52% 92%,
+                  rgba(52, 211, 153, 0.08),
+                  transparent 72%
+          );
+}
+
+.aurora-grid {
+  background-image:
+          linear-gradient(to right, rgba(103, 232, 249, 0.04) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(167, 139, 250, 0.035) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 18%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 18%, transparent 78%);
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-card {
+  background: linear-gradient(
+          180deg,
+          rgba(11, 16, 32, 0.86) 0%,
+          rgba(5, 7, 13, 0.92) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-card-hover:hover {
+  border-color: var(--border-accent);
+  box-shadow:
+          0 12px 32px -10px rgba(103, 232, 249, 0.18),
+          0 0 0 1px rgba(103, 232, 249, 0.12);
+}
+
 @keyframes appleShine {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
 }
 
 .apple-text-shine {
   background: linear-gradient(
           110deg,
-          #0B5F8A 0%,
-          #1696E6 30%,
-          #56C8FF 50%,
+          #38bdf8 0%,
+          #67e8f9 28%,
+          #34d399 48%,
           #ffffff 55%,
-          #56C8FF 60%,
-          #1696E6 80%,
-          #0B5F8A 100%
+          #a78bfa 72%,
+          #67e8f9 100%
   );
   background-size: 200% 100%;
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: appleShine 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation: appleShine 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 @keyframes floatParticleSlow {
-  0%, 100% { transform: translate(0px, 0px); opacity: 0.15; }
-  50% { transform: translate(15px, -25px); opacity: 0.35; }
+  0%,
+  100% {
+    transform: translate(0px, 0px);
+    opacity: 0.14;
+  }
+  50% {
+    transform: translate(15px, -25px);
+    opacity: 0.34;
+  }
 }
 
 @keyframes floatParticleMedium {
-  0%, 100% { transform: translate(0px, 0px); opacity: 0.2; }
-  50% { transform: translate(-20px, 20px); opacity: 0.45; }
+  0%,
+  100% {
+    transform: translate(0px, 0px);
+    opacity: 0.18;
+  }
+  50% {
+    transform: translate(-20px, 20px);
+    opacity: 0.4;
+  }
 }
 
-.particle-faint-1 { animation: floatParticleSlow 9s ease-in-out infinite; }
-.particle-faint-2 { animation: floatParticleMedium 12s ease-in-out infinite; }
-.particle-faint-3 { animation: floatParticleSlow 15s ease-in-out infinite; }
-.particle-faint-4 { animation: floatParticleMedium 11s ease-in-out infinite; }
+.particle-faint-1 {
+  animation: floatParticleSlow 9s ease-in-out infinite;
+}
+.particle-faint-2 {
+  animation: floatParticleMedium 12s ease-in-out infinite;
+}
+.particle-faint-3 {
+  animation: floatParticleSlow 15s ease-in-out infinite;
+}
+.particle-faint-4 {
+  animation: floatParticleMedium 11s ease-in-out infinite;
+}
 
 @keyframes terminalCursor {
-  0%, 45% { opacity: 1; }
-  46%, 100% { opacity: 0; }
+  0%,
+  45% {
+    opacity: 1;
+  }
+  46%,
+  100% {
+    opacity: 0;
+  }
 }
 
 .terminal-cursor {
@@ -75,8 +181,12 @@ body {
 }
 
 @keyframes infiniteScroll {
-  0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .animate-infinite-scroll {

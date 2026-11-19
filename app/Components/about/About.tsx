@@ -4,7 +4,19 @@ import { motion } from 'framer-motion';
 import Tilt from 'react-parallax-tilt';
 import { Terminal, ShieldCheck } from 'lucide-react';
 import Image from 'next/image';
-import { systemProfile } from '../../constants/portfolioData';
+
+const philosophyPoints = [
+    'Understand the problem before writing code.',
+    'Build software with clarity and purpose.',
+    'Keep learning, experimenting, and improving.',
+];
+
+const identityDetails = [
+    { label: 'Identity', value: 'Arpit Srivastava' },
+    { label: 'Education', value: 'B.TECH CSE (AI/ML) · 2024–2028' },
+    { label: 'Location', value: 'NCR, India' },
+    { label: 'Main Stack', value: 'Java · Python · Node.js' },
+];
 
 export default function About() {
     return (
@@ -14,13 +26,10 @@ export default function About() {
                 scroll-mt-24
                 py-16 md:py-20 lg:py-24
                 px-5 sm:px-6 md:px-16
-                bg-[#050505]
                 relative
                 overflow-hidden
             "
         >
-            <div className="absolute inset-0 bg-[radial-gradient(#1c1c1c_1px,transparent_1px)] bg-size-[32px_32px] opacity-10 pointer-events-none" />
-
             <div
                 className="
                     w-full max-w-7xl mx-auto
@@ -29,12 +38,9 @@ export default function About() {
                     items-start
                 "
             >
-
                 <div className="lg:col-span-7 space-y-5 md:space-y-6">
-
                     <div className="flex flex-col items-start">
-
-                        <span className="font-mono text-[10px] sm:text-xs text-[#38BDF8] font-bold tracking-widest uppercase mb-2">
+                        <span className="font-mono text-[10px] sm:text-xs text-[#67E8F9] font-bold tracking-widest uppercase mb-2">
                             $ system --info
                         </span>
 
@@ -46,7 +52,7 @@ export default function About() {
                                 font-black
                                 font-heading
                                 tracking-tight
-                                text-white
+                                text-[#E6EDF7]
                                 uppercase
                                 flex items-center gap-2
                             "
@@ -54,7 +60,7 @@ export default function About() {
                             $ whoami
                         </h2>
 
-                        <div className="w-14 md:w-16 h-0.5 bg-[#38BDF8]/40 mt-3" />
+                        <div className="w-14 md:w-16 h-0.5 bg-[#67E8F9]/50 mt-3" />
                     </div>
 
                     <motion.p
@@ -64,20 +70,21 @@ export default function About() {
                         className="
                             font-mono
                             text-[11px] sm:text-xs
-                            text-[#38BDF8]
+                            text-[#67E8F9]
                             tracking-wide
                             leading-relaxed
                         "
                     >
-                        Every engineer has a story. Here&apos;s mine. ❤️
+                        A little about the person behind the code.
                     </motion.p>
 
-                    <motion.p
+                    <motion.div
                         initial={{ opacity: 0, y: 15 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="
-                            text-[#A3A3A3]
+                            space-y-4
+                            text-[#8FA0B8]
                             text-sm
                             sm:text-base
                             md:text-lg
@@ -85,29 +92,40 @@ export default function About() {
                             font-sans
                         "
                     >
-                        {systemProfile.bio}
-                    </motion.p>
+                        <p>
+                            I&apos;m a Computer Science student who enjoys
+                            understanding how software works beneath the surface.
+                            My interests lie in backend engineering, Java, and
+                            building practical applications that solve real
+                            problems.
+                        </p>
+
+                        <p>
+                            I believe in learning by building, understanding
+                            the fundamentals, and continuously improving the
+                            way I write and design software.
+                        </p>
+                    </motion.div>
 
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="
+                            glass-card
                             p-4 sm:p-5
-                            bg-[#0D0D0D]
-                            border border-[#1F1F1F]
                             rounded-xl
                             space-y-3
                             font-mono
                             text-xs
                         "
                     >
-                        <p className="text-[#38BDF8] font-bold tracking-wider uppercase text-[10px] sm:text-[11px]">
+                        <p className="text-[#67E8F9] font-bold tracking-wider uppercase text-[10px] sm:text-[11px]">
                             Engineering Philosophy
                         </p>
 
-                        <div className="space-y-2 text-neutral-200 font-sans pt-1">
-                            {systemProfile.philosophy.map((item, idx) => (
+                        <div className="space-y-2 text-[#E6EDF7] font-sans pt-1">
+                            {philosophyPoints.map((item, idx) => (
                                 <div
                                     key={idx}
                                     className="
@@ -117,14 +135,13 @@ export default function About() {
                                         leading-relaxed
                                     "
                                 >
-                                    <span className="w-1.5 h-1.5 rounded-full bg-[#38BDF8] mt-1.5 shrink-0" />
+                                    <span className="w-1.5 h-1.5 rounded-full bg-[#67E8F9] mt-1.5 shrink-0" />
 
                                     <span>{item}</span>
                                 </div>
                             ))}
                         </div>
                     </motion.div>
-
                 </div>
 
                 <div
@@ -141,7 +158,7 @@ export default function About() {
                         perspective={900}
                         glareEnable={true}
                         glareMaxOpacity={0.12}
-                        glareColor="#38BDF8"
+                        glareColor="#67E8F9"
                         className="w-full max-w-sm"
                     >
                         <motion.div
@@ -149,11 +166,8 @@ export default function About() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             className="
-                                bg-linear-to-b
-                                from-[#0D0D0D]
-                                to-[#050505]
-                                border border-[#1F1F1F]
-                                hover:border-[#38BDF8]/40
+                                glass-card
+                                glass-card-hover
                                 rounded-2xl
                                 p-4 sm:p-5 lg:p-6
                                 shadow-2xl
@@ -163,21 +177,20 @@ export default function About() {
                                 transition-all duration-300
                             "
                         >
-
                             <div
                                 className="
                                     flex items-center justify-between
-                                    border-b border-[#1F1F1F]
+                                    border-b border-[#1C2433]
                                     pb-3 sm:pb-4
                                     mb-3 sm:mb-4
                                 "
                             >
-                                <div className="flex items-center gap-1.5 font-mono text-[9px] sm:text-[10px] text-[#A3A3A3]">
-                                    <Terminal className="w-3.5 h-3.5 text-[#38BDF8]" />
+                                <div className="flex items-center gap-1.5 font-mono text-[9px] sm:text-[10px] text-[#8FA0B8]">
+                                    <Terminal className="w-3.5 h-3.5 text-[#67E8F9]" />
                                     <span>identity_card.sys</span>
                                 </div>
 
-                                <div className="flex items-center gap-1 text-[9px] sm:text-[10px] font-mono text-[#38BDF8]">
+                                <div className="flex items-center gap-1 text-[9px] sm:text-[10px] font-mono text-[#67E8F9]">
                                     <ShieldCheck className="w-3.5 h-3.5" />
                                     <span>VERIFIED</span>
                                 </div>
@@ -186,32 +199,33 @@ export default function About() {
                             <div
                                 className="
                                     w-full
-                                    h-44
-                                    sm:h-48
-                                    lg:h-52
-                                    bg-[#141414]
-                                    border border-[#1F1F1F]
+                                    aspect-[3/2]
+                                    bg-[#0B1020]
+                                    border border-[#1C2433]
                                     rounded-xl
                                     overflow-hidden
                                     relative
                                     mb-3 sm:mb-4
-                                    flex items-center justify-center
-                                    group-hover:border-[#38BDF8]/30
-                                    transition
+                                    group-hover:border-[#67E8F9]/40
+                                    transition-all duration-300
                                 "
                             >
                                 <Image
-                                    src="/arpit_pfp_terminal_prompt.png"
-                                    alt="Arpit Srivastava"
+                                    src="/arpit-java-workspace.png"
+                                    alt="Arpit's Java development workspace illustration"
                                     fill
+                                    priority={false}
                                     sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) 448px, 384px"
-                                    className="object-cover grayscale hover:grayscale-0 transition duration-500"
+                                    className="
+                                        object-contain
+                                        transition-transform duration-500
+                                        group-hover:scale-[1.02]
+                                    "
                                 />
                             </div>
 
                             <div className="space-y-2.5 font-mono text-[11px] sm:text-xs">
-
-                                {systemProfile.details.map((item, idx) => (
+                                {identityDetails.map((item, idx) => (
                                     <div
                                         key={idx}
                                         className="
@@ -220,17 +234,17 @@ export default function About() {
                                             sm:items-start
                                             justify-between
                                             gap-1.5 sm:gap-2
-                                            border-b border-[#141414]
+                                            border-b border-[#1C2433]/70
                                             pb-2.5
                                         "
                                     >
-                                        <span className="text-[9px] sm:text-[10px] uppercase text-[#A3A3A3] shrink-0">
+                                        <span className="text-[9px] sm:text-[10px] uppercase text-[#8FA0B8] shrink-0">
                                             {item.label}
                                         </span>
 
                                         <span
                                             className="
-                                                text-white
+                                                text-[#E6EDF7]
                                                 font-medium
                                                 text-left sm:text-right
                                                 sm:max-w-[78%]
@@ -242,13 +256,10 @@ export default function About() {
                                         </span>
                                     </div>
                                 ))}
-
                             </div>
-
                         </motion.div>
                     </Tilt>
                 </div>
-
             </div>
         </section>
     );

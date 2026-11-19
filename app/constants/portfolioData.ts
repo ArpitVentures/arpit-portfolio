@@ -28,225 +28,338 @@ export interface JourneyEvent {
 }
 
 export const systemProfile = {
-    command: "npx whoami --detailed",
-    bio: "I'm a Computer Science student focused on backend engineering and artificial intelligence. I enjoy building scalable software, exploring modern technologies, and solving real-world problems through practical projects.",
+    command: 'npx whoami --detailed',
+    bio: "I'm a Computer Science student who enjoys understanding how software works beneath the surface. My interests lie in backend engineering, Java, and building practical applications that solve real problems.",
     philosophy: [
-        "Build clean software.",
-        "Solve real problems.",
-        "Keep learning."
+        'Understand the problem before writing code.',
+        'Build software with clarity and purpose.',
+        'Keep learning, experimenting, and improving.',
     ],
     currentFocus: [
-        "Backend Engineering",
-        "Artificial Intelligence",
-        "Full-Stack Development",
-        "Data Structures & Algorithms"
+        'Backend Engineering',
+        'Java & System Design',
+        'AI-Powered Applications',
+        'Data Structures & Algorithms',
     ],
     futureGoals: [
-        "Become a Software Engineer",
-        "Contribute to impactful products",
-        "Build my own technology company"
+        'Grow as a Software Engineer in Product-Based Companies',
+        'Build reliable backend systems and practical tools',
+        'Launch a SaaS product in the long term',
     ],
     details: [
-        { label: "Identity", value: "Arpit Srivastava" },
-        { label: "Education", value: "B.TECH CSE (AI/ML) · 2024–2028" },
-        { label: "Location", value: "India 🇮🇳" },
-        { label: "Focus", value: "Backend Engineering & AI" },
-        { label: "Main Stack", value: "Node.js / Python / Java / React" },
-        { label: "Active Build", value: "ORBIQ v1.0.5" }
-    ]
+        { label: 'Identity', value: 'Arpit Srivastava' },
+        { label: 'Education', value: 'B.Tech CSE (AI/ML) · 2024–2028' },
+        { label: 'Location', value: 'NCR, India' },
+        { label: 'Focus', value: 'Backend Engineering & Java' },
+        { label: 'Main Stack', value: 'Java · Python · Node.js' },
+    ],
 };
 
 export const techArsenal = {
-    marquee: ["Python", "Java", "Docker", "FastAPI", "MongoDB", "Next.js", "React", "Express", "Node.js", "PostgreSQL", "Git", "TypeScript"],
+    marquee: [
+        'Java',
+        'Python',
+        'TypeScript',
+        'JavaScript',
+        'SQL',
+        'Node.js',
+        'Express.js',
+        'FastAPI',
+        'PostgreSQL',
+        'MongoDB',
+        'Prisma ORM',
+        'React.js',
+    ],
     categories: [
         {
-            cmd: "$ tech --backend",
-            skills: ["Node.js", "Express", "Python", "FastAPI", "Java", "REST APIs", "PostgreSQL", "MongoDB"]
+            cmd: '$ tech --backend',
+            skills: [
+                'Java',
+                'Python',
+                'Node.js',
+                'Express.js',
+                'FastAPI',
+                'REST APIs',
+                'PostgreSQL',
+                'MongoDB',
+            ],
         },
         {
-            cmd: "$ tech --tools",
-            skills: ["Docker", "Git / GitHub", "React", "TypeScript", "Razorpay"]
-        }
-    ]
+            cmd: '$ tech --tooling',
+            skills: [
+                'Prisma ORM',
+                'SQLAlchemy & Alembic',
+                'Git & GitHub',
+                'React.js',
+                'TypeScript',
+            ],
+        },
+    ],
 };
 
 export const projectsData: Project[] = [
     {
-        id: "orbiq-workspace",
-        title: "ORBIQ Productivity Workspace",
-        tagline: "Modern productivity workspace with intelligent task management, collaboration, and subscription-based team workflows.",
-        category: "Full-Stack",
-        tags: ["React", "Node.js", "Express", "MongoDB", "JWT", "Razorpay", "Nodemailer"],
-        shortDesc: "Full-stack productivity platform featuring AI assistance, secure authentication, collaborative workspaces, and subscription management.",
-        problem: "Modern teams often rely on multiple disconnected tools for planning, collaboration, and task tracking, leading to fragmented workflows, reduced visibility, and lower productivity.",
-        solution: "Developed a scalable MERN-based productivity workspace that unifies task management, AI-powered assistance, secure authentication, subscription billing, and collaborative workflows.",
-        impact: "Centralizes productivity, collaboration, and subscription management into a unified workspace.",
-        features: [
-            "AI Assistant (HORIZON)",
-            "Workspace & Task Management",
-            "Secure Authentication (JWT)",
-            "Razorpay Subscription System",
-            "Email Verification & Password Reset"
+        id: 'orbiq-workspace',
+        title: 'ORBIQ Productivity Workspace',
+        tagline:
+            'A full-stack productivity workspace for managing tasks, deadlines, and productivity insights.',
+        category: 'Full-Stack',
+        tags: [
+            'React.js',
+            'Vite',
+            'Node.js',
+            'Express.js',
+            'MongoDB',
+            'JWT',
+            'Recharts',
         ],
-        github: "https://github.com/ArpitVentures/orbiq-by-arpit",
-        demo: "https://orbiq-by-arpit.vercel.app",
+        shortDesc:
+            'A deployed productivity workspace featuring authentication, mission and task management, productivity analytics, subscription-related functionality, and automated issue reporting.',
+        problem:
+            'Managing tasks, priorities, deadlines, and productivity information across disconnected tools can make everyday work difficult to organize and monitor.',
+        solution:
+            'Developed a full-stack productivity workspace using React and Vite on the frontend and Node.js, Express, and MongoDB on the backend. Implemented JWT authentication, mission and task management, productivity analytics, subscription-related functionality, and a Mission Support system with automated administrative email notifications.',
+        impact:
+            'Brings task organization, productivity insights, deadline tracking, and issue reporting together in one deployed application.',
+        features: [
+            'JWT Authentication & Profile Management',
+            'Mission & Task Management',
+            'Priority and Deadline Tracking',
+            'Productivity Analytics & Telemetry',
+            'Subscription & Plan Management',
+            'Mission Support & Automated Email Notifications',
+        ],
+        github: 'https://github.com/ArpitVentures/orbiq-by-arpit',
+        demo: 'https://orbiq-by-arpit.vercel.app',
         featured: true,
-
-        backgroundImage: "/projects/orbiq.png",
-        backgroundColor: "#07152B"
+        backgroundImage: '/projects/orbiq.png',
+        backgroundColor: '#0B1020',
     },
     {
-        id: "financial-risk-fraud-detection",
-        title: "Machine Learning-Based Financial Risk Assessment and Fraud Detection Framework",
-        tagline: "Machine learning framework for assessing financial risk and detecting potentially fraudulent transactions.",
-        category: "AI / ML",
-        tags: ["Python", "Machine Learning", "Scikit-Learn", "Data Analysis"],
-        shortDesc: "Machine learning-based system designed to assess financial risk and identify potentially fraudulent patterns in financial data.",
-        problem: "Financial systems need reliable ways to assess risk and identify suspicious patterns in transaction and financial data.",
-        solution: "Developing a machine learning framework that combines data processing, predictive modeling, and fraud detection to support financial risk assessment.",
-        impact: "Aims to provide data-driven risk insights and assist in identifying potentially fraudulent activity.",
-        github: "https://github.com/ArpitSrivastava28/financial-risk-fraud-framework",
+        id: 'fraudshield-risk-platform',
+        title: 'FraudShield — Financial Risk & Fraud Detection',
+        tagline:
+            'A machine learning-based financial risk assessment and fraud detection framework. (Technical Lead & System Architect)',
+        category: 'AI / ML',
+        tags: [
+            'Python',
+            'FastAPI',
+            'React.js',
+            'Scikit-learn',
+            'Random Forest',
+            'SQLite',
+            'SQLAlchemy',
+            'Alembic',
+            'Pandas',
+            'NumPy',
+            'JWT',
+            'Joblib',
+        ],
+        shortDesc:
+            'A team-built financial risk assessment platform combining transaction fraud detection and credit risk evaluation through separate machine learning models.',
+        problem:
+            'Identifying potentially fraudulent transactions and assessing credit risk requires structured data processing and predictive models that can support consistent evaluation.',
+        solution:
+            'Served as Technical Lead & System Architect for a team project built with React, Vite, and Tailwind CSS on the frontend and Python, FastAPI, and Uvicorn on the backend. Integrated JWT authentication, SQLite persistence using SQLAlchemy and Alembic, data processing with Pandas and NumPy, and separate Scikit-learn Random Forest models for fraud detection and credit risk assessment, with Joblib for model serialization.',
+        impact:
+            'Combines transaction fraud prediction, credit risk evaluation, authentication, and dashboard-based inspection in one application.',
+        features: [
+            'Separate Fraud Detection & Credit Risk Models',
+            'Random Forest Classification with Scikit-learn',
+            'Model Serialization using Joblib',
+            'FastAPI Backend & JWT Authentication',
+            'SQLite Persistence with SQLAlchemy & Alembic',
+            'Financial Data Processing with Pandas & NumPy',
+        ],
+        github: 'https://github.com/ArpitSrivastava28/financial-risk-fraud-framework',
         featured: true,
-
-        backgroundImage: "/projects/financial-risk.png",
-        backgroundColor: "#06191A"
+        backgroundImage: '/projects/financial-risk.png',
+        backgroundColor: '#0B1020',
     },
     {
-        id: "focus-guard-vision",
-        title: "FocusGuard Distraction Tracker",
-        tagline: "Real-time facial landmark tracking and fatigue detection system.",
-        category: "Computer Vision",
-        tags: ["Python", "OpenCV", "PyTorch", "Tailwind CSS"],
-        shortDesc: "Computer vision application running locally to monitor fatigue, eye strain, and distraction during work sessions.",
-        problem: "Remote engineers and students face undetected fatigue and focus loss during long computer sessions.",
-        solution: "Implemented local OpenCV facial landmark tracking to provide real-time focus feedback without external video transmission.",
-        github: "https://github.com/ArpitVentures/focus-guard-vision",
+        id: 'devpulse-ai',
+        title: 'DevPulse AI',
+        tagline:
+            'AI-powered code security analysis and live vulnerability research platform.',
+        category: 'AI / ML',
+        tags: [
+            'Node.js',
+            'Express.js',
+            'TypeScript',
+            'React.js',
+            'Static Analysis',
+            'NVIDIA Nemotron',
+            'Tavily API',
+        ],
+        shortDesc:
+            'A developer-focused security platform combining custom static analysis, dependency auditing, live security research, and AI-generated remediation guidance.',
+        problem:
+            'Developers need to identify potentially vulnerable coding patterns, review dependency risks, and research security issues without relying on disconnected tools and manual investigation.',
+        solution:
+            'Built a full-stack security analysis platform with custom static security detectors, dependency auditing, GitHub public repository import, and local project uploads. Integrated Tavily Search API for live security intelligence and NVIDIA Nemotron through Nebius Token Factory for contextual explanations and remediation recommendations.',
+        impact:
+            'Combines automated code analysis, dependency intelligence, live security research, and AI-assisted remediation into a unified developer workflow.',
+        features: [
+            'Custom Static Security Detectors',
+            'GitHub Repository Import & Local Project Upload',
+            'Dependency Auditing',
+            'Tavily-Powered Live Security Research',
+            'NVIDIA Nemotron AI Explanations',
+            'Security Analysis Dashboard',
+        ],
+        github: 'https://github.com/ArpitVentures/DevPulse-AI',
+        demo: 'https://devpulse-ai-iz95.onrender.com',
+        featured: true,
+        backgroundImage: '/projects/devpulse-ai.png',
+        backgroundColor: '#0B1020',
+    },
+    {
+        id: 'focus-guard-vision',
+        title: 'FocusGuard Studio',
+        tagline:
+            'Real-time attention monitoring through interpretable computer vision and edge computing.',
+        category: 'Computer Vision',
+        tags: [
+            'Python',
+            'OpenCV',
+            'MediaPipe',
+            'NumPy',
+            'PyQt6',
+            'SQLite',
+        ],
+        shortDesc:
+            'An offline desktop application that monitors attention using facial landmarks, blink analysis, drowsiness detection, and 3D head pose estimation.',
+        problem:
+            'Long screen-based work sessions can lead to reduced attention, while cloud-dependent monitoring approaches may introduce unnecessary privacy concerns.',
+        solution:
+            'Built a modular, multithreaded Python desktop application using MediaPipe Face Mesh, OpenCV, and PyQt6. Implemented EAR-based blink analysis, drowsiness detection, solvePnP-based 3D head pose estimation, and an interpretable priority-based focus engine with SQLite-backed session telemetry.',
+        impact:
+            'Provides real-time attention feedback and session insights while keeping webcam processing and stored session data local to the machine.',
+        features: [
+            '478-Point MediaPipe Face Mesh',
+            'EAR-Based Blink & Drowsiness Detection',
+            '3D Head Pose Estimation',
+            'Interpretable Focus Scoring Engine',
+            'Real-Time PyQt6 Desktop Dashboard',
+            'SQLite Session Analytics',
+        ],
+        github: 'https://github.com/ArpitVentures/focus-guard-vision',
         featured: false,
-
-        backgroundImage: "/projects/focusguard.png",
-        backgroundColor: "#061426"
+        backgroundImage: '/projects/focusguard.png',
+        backgroundColor: '#0B1020',
     },
     {
-        id: "arpit-os-portfolio",
-        title: "ARPIT.OS Terminal Portfolio",
-        tagline: "Operating system & CLI themed developer portfolio.",
-        category: "Full-Stack",
-        tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-        shortDesc: "Interactive developer portfolio built with an authentic terminal/OS aesthetic, motion triggers, and responsive layout.",
-        problem: "Generic portfolio websites fail to represent software engineering fundamentals and technical personality.",
-        solution: "Architected a custom CLI-themed interface mimicking operating system commands and fast keyboard navigation.",
-        github: "https://github.com/ArpitVentures/arpit-portfolio",
-        demo: "https://arpitsrivastava.dev",
+        id: 'arpit-os-portfolio',
+        title: 'ARPIT.OS Developer Portfolio',
+        tagline:
+            'A terminal-inspired developer portfolio built to present projects, technologies, and engineering interests interactively.',
+        category: 'Full-Stack',
+        tags: [
+            'Next.js',
+            'React',
+            'TypeScript',
+            'Tailwind CSS',
+            'Framer Motion',
+        ],
+        shortDesc:
+            'An interactive developer portfolio featuring project exploration, technology inspection, animated interfaces, and a responsive dark-themed design.',
+        problem:
+            'Static resume summaries provide limited opportunities for visitors to explore a developer’s projects, technical stack, and engineering work in detail.',
+        solution:
+            'Built a responsive portfolio using Next.js, React, and TypeScript with a terminal-inspired visual identity, interactive technology inspector, project detail views, category filtering, and Framer Motion transitions.',
+        impact:
+            'Presents technical interests, technology usage, and project details through an interactive portfolio experience.',
+        features: [
+            'Interactive Tech Inspector',
+            'Project Details & Category Filtering',
+            'Animated UI with Framer Motion',
+            'Responsive Terminal-Inspired Interface',
+        ],
+        github: 'https://github.com/ArpitVentures/arpit-portfolio',
+        demo: 'https://arpit-srivastava-real-portfolio.vercel.app/',
         featured: false,
-
-        backgroundImage: "/projects/arpit-os.png",
-        backgroundColor: "#071016"
+        backgroundImage: '/projects/arpit-os.png',
+        backgroundColor: '#0B1020',
     },
     {
-        id: "expense-tracker-java",
-        title: "Java Expense Tracker",
-        tagline: "Personal expense management application built with Java.",
-        category: "Java",
-        tags: ["Java", "OOP", "Collections", "File Handling"],
-        shortDesc: "Console-based application for recording income and expenses, tracking balances, and managing monthly spending using OOP principles.",
-        problem: "Managing daily expenses manually makes it difficult to understand spending habits and maintain budgets.",
-        solution: "Built a Java application that organizes financial records, categorizes transactions, and calculates balances through a simple CLI.",
-        github: "https://github.com/ArpitVentures/Java-Expense-Tracker",
+        id: 'expense-tracker-java',
+        title: 'Java Expense Tracker',
+        tagline:
+            'A console-based expense tracker built with Java, object-oriented design, and file-based persistence.',
+        category: 'Java',
+        tags: [
+            'Java',
+            'OOP',
+            'ArrayList',
+            'Collections',
+            'File Handling',
+        ],
+        shortDesc:
+            'A modular Java console application for recording, organizing, filtering, and reviewing personal expenses with persistent file storage.',
+        problem:
+            'Recording and reviewing everyday expenses manually can become disorganized without structured records and simple category-based organization.',
+        solution:
+            'Built a menu-driven Java application using object-oriented design and a modular model-service-main structure. Used ArrayList for dynamic expense management and BufferedReader and FileWriter for persistent storage in a local text file.',
+        impact:
+            'Demonstrates practical Java fundamentals, modular application design, collection handling, and file-based data persistence.',
+        features: [
+            'Add & Delete Expenses',
+            'Category-Based Expense Filtering',
+            'Formatted Expense Records',
+            'Total Expense Calculation',
+            'Persistent Storage using File Handling',
+        ],
+        github: 'https://github.com/ArpitVentures/Java-Expense-Tracker',
         featured: false,
         isFoundation: true,
-
-        backgroundImage: "/projects/java-expense.png",
-        backgroundColor: "#1A0B04"
+        backgroundImage: '/projects/java-expense.png',
+        backgroundColor: '#0B1020',
     },
-    {
-        id: "student-management-java",
-        title: "Student Management System",
-        tagline: "Student record management system using Java.",
-        category: "Java",
-        tags: ["Java", "OOP", "CRUD", "Collections"],
-        shortDesc: "Java-based application for managing student information, supporting record creation, updates, searching, and deletion through a structured menu interface.",
-        problem: "Managing student records manually becomes inefficient as the number of students grows.",
-        solution: "Developed a CRUD-based Java application that stores and manages student information while strengthening object-oriented design.",
-        github: "https://github.com/ArpitVentures/Student_Management_System",
-        featured: false,
-        isFoundation: true,
-
-        backgroundImage: "/projects/student-management.png",
-        backgroundColor: "#071326"
-    },
-    {
-        id: "notes-manager-java",
-        title: "Java Notes Manager",
-        tagline: "Lightweight notes management application built with Java.",
-        category: "Java",
-        tags: ["Java", "File Handling", "OOP", "Collections"],
-        shortDesc: "Console application for creating, viewing, editing, and deleting notes while practicing file handling and clean application structure.",
-        problem: "Quickly organizing personal notes without relying on external software can be difficult for simple use cases.",
-        solution: "Built a lightweight Java notes manager that stores and retrieves notes efficiently using Java file operations.",
-        github: "https://github.com/ArpitVentures/Notes_Manager_System",
-        featured: false,
-        isFoundation: true,
-
-        backgroundImage: "/projects/java-notes.png",
-        backgroundColor: "#10091F"
-    }
 ];
 
 export const journeyEvents: JourneyEvent[] = [
     {
-        year: "2024",
-        title: "Started B.TECH CSE (AI/ML)",
-        subtitle: "Computer Science Fundamentals",
-        description: "Began my CS degree focused on core programming, object-oriented concepts, and problem-solving fundamentals.",
-        cmd: "$ init --education",
-        status: "IN_PROGRESS"
+        year: '2024',
+        title: 'Started B.Tech CSE (AI/ML)',
+        subtitle: 'IILM University, Greater Noida',
+        description:
+            'Started Computer Science and Engineering with a focus on programming fundamentals, object-oriented design, and problem-solving.',
+        cmd: '$ init --education',
+        status: 'IN_PROGRESS',
     },
     {
-        year: "2025",
-        title: "Java Console Projects",
-        subtitle: "Logic & Data Structures",
-        description: "Built command-line tools and console applications in Java to strengthen algorithms, memory logic, and clean code principles.",
-        cmd: "$ javac App.java",
-        status: "COMPLETED"
+        year: '2025',
+        title: 'Java & OOP Foundations',
+        subtitle: 'Core Programming & Problem Solving',
+        description:
+            'Built Java console applications and practiced data structures and algorithms to strengthen core software engineering fundamentals.',
+        cmd: '$ javac ExpenseTracker.java',
+        status: 'COMPLETED',
     },
     {
-        year: "2026",
-        title: "ORBIQ Productivity Workspace",
-        subtitle: "Full-Stack SaaS Application",
-        description: "Built and deployed a complete productivity SaaS platform featuring AI assistance, Razorpay billing, and team workspaces.",
-        cmd: "$ npm run dev --orbiq",
-        status: "COMPLETED"
+        year: '2026',
+        title: 'Full-Stack, AI/ML & Computer Vision Projects',
+        subtitle: 'ORBIQ, FraudShield, DevPulse AI & FocusGuard Studio',
+        description:
+            'Worked across React, Node.js, FastAPI, Scikit-learn, computer vision, databases, and AI-powered security analysis to build practical applications.',
+        cmd: '$ run --projects',
+        status: 'IN_PROGRESS',
     },
     {
-        year: "2026",
-        title: "Software Developer Intern @ W3Villa",
-        subtitle: "Software Development Experience",
-        description: "Worked on full-stack application development, REST APIs, backend logic, database operations, and software development workflows.",
-        cmd: "$ sudo service internship start",
-        status: "COMPLETED"
+        year: 'Future',
+        title: 'Software Engineer (PBCs & Systems)',
+        subtitle: 'Backend & Scalable Software',
+        description:
+            'Aiming for strong software engineering roles in product-based companies with a focus on clean backend systems and continuous growth.',
+        cmd: '$ deploy --career',
+        status: 'FUTURE',
     },
-    {
-        year: "2026",
-        title: "VISION",
-        subtitle: "Personal AI Assistant Project",
-        description: "Building VISION as my current AI-focused project, exploring intelligent assistance, system interaction, and practical AI applications.",
-        cmd: "$ vision --initialize",
-        status: "IN_PROGRESS"
-    },
-    {
-        year: "Future",
-        title: "Software Engineer",
-        subtitle: "Building Scalable Systems",
-        description: "Targeting high-impact backend engineering roles to architect reliable software used by thousands of people.",
-        cmd: "$ deploy --career",
-        status: "FUTURE"
-    }
 ];
 
 export const contactInfo = {
-    personalEmail: "arpitsrivastava1101@gmail.com",
-    businessEmail: "geniusbillionairearpit@gmail.com",
-    github: "https://github.com/ArpitVentures",
-    linkedin: "https://www.linkedin.com/in/arpit-srivastava-wd",
-    location: "India 🇮🇳",
+    personalEmail: 'arpitsrivastava1101@gmail.com',
+    businessEmail: 'geniusbillionairearpit@gmail.com',
+    github: 'https://github.com/ArpitVentures',
+    linkedin: 'https://www.linkedin.com/in/arpit-srivastava-wd',
+    location: 'NCR, India',
 };
