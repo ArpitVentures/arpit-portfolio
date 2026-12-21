@@ -15,7 +15,7 @@ import {
     Layers3,
 } from 'lucide-react';
 import Tilt from 'react-parallax-tilt';
-import { systemProfile } from '../../constants/portfolioData';
+import { systemProfile, contactInfo } from '../../constants/portfolioData';
 
 const roles = [
     'Backend Engineering',
@@ -281,7 +281,7 @@ export default function Hero() {
                         </a>
 
                         <a
-                            href="/Arpit_Srivastava_Resume.pdf"
+                            href={contactInfo.resume}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="

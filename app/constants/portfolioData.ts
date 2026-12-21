@@ -139,7 +139,7 @@ export const projectsData: Project[] = [
         id: 'fraudshield-risk-platform',
         title: 'FraudShield — Financial Risk & Fraud Detection',
         tagline:
-            'A machine learning-based financial risk assessment and fraud detection framework. (Technical Lead & System Architect)',
+            'A machine learning-based financial risk assessment and fraud detection framework. (Technical & Project Lead)',
         category: 'AI / ML',
         tags: [
             'Python',
@@ -156,22 +156,23 @@ export const projectsData: Project[] = [
             'Joblib',
         ],
         shortDesc:
-            'A team-built financial risk assessment platform combining transaction fraud detection and credit risk evaluation through separate machine learning models.',
+            'A team-built financial risk assessment platform combining transaction fraud detection and credit risk evaluation through separate Random Forest models.',
         problem:
             'Identifying potentially fraudulent transactions and assessing credit risk requires structured data processing and predictive models that can support consistent evaluation.',
         solution:
-            'Served as Technical Lead & System Architect for a team project built with React, Vite, and Tailwind CSS on the frontend and Python, FastAPI, and Uvicorn on the backend. Integrated JWT authentication, SQLite persistence using SQLAlchemy and Alembic, data processing with Pandas and NumPy, and separate Scikit-learn Random Forest models for fraud detection and credit risk assessment, with Joblib for model serialization.',
+            'Led a four-member team in developing a financial risk assessment platform using separate Scikit-learn Random Forest models for transaction fraud detection and credit delinquency prediction. Engineered data preparation and evaluation pipelines across IEEE-CIS (590K+ transactions) and Give Me Some Credit (150K records), using chronological and stratified holdout strategies respectively. Integrated FastAPI inference services with a React analytics dashboard.',
         impact:
-            'Combines transaction fraud prediction, credit risk evaluation, authentication, and dashboard-based inspection in one application.',
+            'Experimental models achieved ROC-AUC scores of 0.8669 for transaction fraud detection and 0.8573 for credit risk prediction on independent holdout datasets.',
         features: [
             'Separate Fraud Detection & Credit Risk Models',
             'Random Forest Classification with Scikit-learn',
-            'Model Serialization using Joblib',
+            'IEEE-CIS & Give Me Some Credit Dataset Evaluation',
+            'Chronological & Stratified Holdout Strategies',
             'FastAPI Backend & JWT Authentication',
             'SQLite Persistence with SQLAlchemy & Alembic',
-            'Financial Data Processing with Pandas & NumPy',
+            'React-Based Financial Analytics Dashboard',
         ],
-        github: 'https://github.com/ArpitSrivastava28/financial-risk-fraud-framework',
+        github: 'https://github.com/ArpitVentures/Fraud-Shield',
         featured: true,
         backgroundImage: '/projects/financial-risk.png',
         backgroundColor: '#0B1020',
@@ -205,6 +206,8 @@ export const projectsData: Project[] = [
             'Dependency Auditing',
             'Tavily-Powered Live Security Research',
             'NVIDIA Nemotron AI Explanations',
+            'Graceful Degradation During External API Failures',
+            '24 Passing Vitest Tests',
             'Security Analysis Dashboard',
         ],
         github: 'https://github.com/ArpitVentures/DevPulse-AI',
@@ -362,4 +365,5 @@ export const contactInfo = {
     github: 'https://github.com/ArpitVentures',
     linkedin: 'https://www.linkedin.com/in/arpit-srivastava-wd',
     location: 'NCR, India',
+    resume: '/documents/Arpit_Srivastava_SDE_Resume.pdf',
 };
