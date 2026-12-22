@@ -41,13 +41,12 @@ export default function Hero() {
                 min-h-[100svh]
                 flex flex-col justify-center
                 px-5 sm:px-6 md:px-12 lg:px-16
-                pt-24 sm:pt-28
-                pb-12
+                pt-20 sm:pt-24
+                pb-8
                 relative
                 overflow-hidden
             "
         >
-
             <div
                 className="
                     absolute
@@ -84,16 +83,14 @@ export default function Hero() {
                     grid
                     grid-cols-1
                     lg:grid-cols-12
-                    gap-12
+                    gap-10
                     lg:gap-8
-                    items-center
+                    items-start
                     relative
                     z-10
                 "
             >
-
                 <div className="lg:col-span-7 space-y-5 md:space-y-6">
-
                     <motion.div
                         initial={{ opacity: 0, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -329,7 +326,6 @@ export default function Hero() {
                 </div>
 
                 <div className="lg:col-span-5 w-full flex justify-center">
-
                     <Tilt
                         tiltMaxAngleX={7}
                         tiltMaxAngleY={7}
@@ -353,15 +349,13 @@ export default function Hero() {
                                 rounded-2xl
                                 p-4
                                 sm:p-5
-                                md:p-6
                                 shadow-[0_20px_80px_rgba(0,0,0,0.3)]
-                                space-y-5
+                                space-y-3.5
                                 font-mono
                                 transition-all
                                 duration-300
                             "
                         >
-
                             <div
                                 className="
                                     flex
@@ -369,12 +363,11 @@ export default function Hero() {
                                     justify-between
                                     border-b
                                     border-[#1C2433]
-                                    pb-4
+                                    pb-3
                                     gap-3
                                 "
                             >
-                                <div className="flex items-center gap-3 min-w-0">
-
+                                <div className="flex items-center gap-2.5 min-w-0">
                                     <div className="flex items-center gap-1.5">
                                         <span className="w-2.5 h-2.5 rounded-full bg-[#FB7185]" />
                                         <span className="w-2.5 h-2.5 rounded-full bg-[#FBBF24]" />
@@ -407,116 +400,140 @@ export default function Hero() {
                                 </span>
                             </div>
 
-                            <div className="space-y-1">
-                                <div className="flex items-center gap-2">
-                                    <Cpu className="w-4 h-4 text-[#67E8F9]" />
+                            <div className="flex items-center justify-between gap-2">
+                                <div>
+                                    <div className="flex items-center gap-1.5">
+                                        <Cpu className="w-3.5 h-3.5 text-[#67E8F9]" />
 
-                                    <span className="text-[#8FA0B8] text-[10px] sm:text-xs">
-                                        SYSTEM IDENTITY
-                                    </span>
-                                </div>
-
-                                <div className="flex items-end justify-between gap-2">
-                                    <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-[#E6EDF7]">
-                                        ARPIT.OS
-                                    </h2>
-
-                                    <span
-                                        className="
-                                            px-2
-                                            py-1
-                                            rounded-md
-                                            bg-[#67E8F9]/10
-                                            border border-[#67E8F9]/20
-                                            text-[#67E8F9]
-                                            text-[9px]
-                                            sm:text-[10px]
-                                            font-bold
-                                        "
-                                    >
-                                        v2.0.0
-                                    </span>
-                                </div>
-
-                                <p className="text-[#64748B] text-[9px] sm:text-[10px]">
-                                    SOFTWARE ENGINEERING PROFILE
-                                </p>
-                            </div>
-
-                            <div
-                                className="
-                                    relative
-                                    overflow-hidden
-                                    rounded-xl
-                                    border border-[#67E8F9]/20
-                                    bg-gradient-to-br
-                                    from-[#67E8F9]/[0.09]
-                                    to-[#0B1020]
-                                    p-3.5
-                                    sm:p-4
-                                "
-                            >
-                                <div className="flex items-center justify-between gap-2">
-                                    <span className="text-[#8FA0B8] text-[9px] sm:text-[10px]">
-                                        CORE FOCUS
-                                    </span>
-
-                                    <Layers3 className="w-4 h-4 text-[#67E8F9]" />
-                                </div>
-
-                                <h3 className="text-[#67E8F9] text-base sm:text-lg font-bold mt-2">
-                                    Backend Engineering
-                                </h3>
-
-                                <p className="text-[#8FA0B8] text-[10px] sm:text-xs mt-1">
-                                    Primary Language: Java
-                                </p>
-                            </div>
-
-                            <div className="space-y-3">
-
-                                <div className="flex items-center justify-between gap-3">
-                                    <div className="flex items-center gap-2 text-[#8FA0B8]">
-                                        <BookOpen className="w-3.5 h-3.5" />
-
-                                        <span className="text-[10px] sm:text-[11px]">
-                                            CURRENT LEARNING
+                                        <span className="text-[#8FA0B8] text-[9px] sm:text-[10px]">
+                                            SYSTEM IDENTITY
                                         </span>
                                     </div>
 
-                                    <span className="text-[#E6EDF7] text-[10px] sm:text-[11px] font-semibold text-right">
-                                        DSA &amp; Backend Development
+                                    <h2 className="text-lg sm:text-xl font-bold tracking-tight text-[#E6EDF7]">
+                                        ARPIT.OS
+                                    </h2>
+                                </div>
+
+                                <span
+                                    className="
+                                        px-2
+                                        py-0.5
+                                        rounded-md
+                                        bg-[#67E8F9]/10
+                                        border border-[#67E8F9]/20
+                                        text-[#67E8F9]
+                                        text-[9px]
+                                        sm:text-[10px]
+                                        font-bold
+                                    "
+                                >
+                                    v2.0.0
+                                </span>
+                            </div>
+
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <div
+                                    className="
+                                        rounded-xl
+                                        border border-[#67E8F9]/20
+                                        bg-gradient-to-br
+                                        from-[#67E8F9]/[0.09]
+                                        to-[#0B1020]
+                                        p-3
+                                    "
+                                >
+                                    <div className="flex items-center justify-between gap-1">
+                                        <span className="text-[#8FA0B8] text-[9px]">
+                                            CORE FOCUS
+                                        </span>
+
+                                        <Layers3 className="w-3.5 h-3.5 text-[#67E8F9]" />
+                                    </div>
+
+                                    <h3 className="text-[#67E8F9] text-sm font-bold mt-1.5">
+                                        Backend Eng
+                                    </h3>
+
+                                    <p className="text-[#8FA0B8] text-[10px] mt-0.5">
+                                        Java Primary
+                                    </p>
+                                </div>
+
+                                <div
+                                    className="
+                                        rounded-xl
+                                        border border-[#A78BFA]/25
+                                        bg-gradient-to-br
+                                        from-[#A78BFA]/[0.09]
+                                        to-[#0B1020]
+                                        p-3
+                                    "
+                                >
+                                    <div className="flex items-center justify-between gap-1">
+                                        <span className="text-[#8FA0B8] text-[9px]">
+                                            BUILDING
+                                        </span>
+
+                                        <span
+                                            className="
+                                                px-1.5 py-0.5 rounded
+                                                bg-[#34D399]/15
+                                                text-[#34D399]
+                                                text-[8px] font-bold
+                                            "
+                                        >
+                                            IN PROGRESS
+                                        </span>
+                                    </div>
+
+                                    <h3 className="text-[#E6EDF7] text-sm font-bold mt-1.5">
+                                        DilliDera
+                                    </h3>
+
+                                    <p className="text-[#C4B5FD] text-[9px] mt-0.5 truncate">
+                                        Next.js · Java · PostgreSQL
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div className="space-y-2 text-[10px] sm:text-[11px]">
+                                <div className="flex items-center justify-between gap-2">
+                                    <div className="flex items-center gap-1.5 text-[#8FA0B8]">
+                                        <BookOpen className="w-3.5 h-3.5" />
+
+                                        <span>CURRENT LEARNING</span>
+                                    </div>
+
+                                    <span className="text-[#E6EDF7] font-semibold text-right">
+                                        DSA &amp; Backend
                                     </span>
                                 </div>
 
                                 <div className="h-px bg-[#1C2433]/70" />
 
-                                <div className="flex items-center justify-between gap-3">
-                                    <div className="flex items-center gap-2 text-[#8FA0B8]">
+                                <div className="flex items-center justify-between gap-2">
+                                    <div className="flex items-center gap-1.5 text-[#8FA0B8]">
                                         <GraduationCap className="w-3.5 h-3.5" />
 
-                                        <span className="text-[10px] sm:text-[11px]">
-                                            EDUCATION
-                                        </span>
+                                        <span>EDUCATION</span>
                                     </div>
 
-                                    <span className="text-[#E6EDF7] text-[10px] sm:text-[11px] font-semibold text-right">
+                                    <span className="text-[#E6EDF7] font-semibold text-right">
                                         B.Tech CSE · AI/ML
                                     </span>
                                 </div>
 
                                 <div className="h-px bg-[#1C2433]/70" />
 
-                                <div className="flex items-center justify-between gap-3">
-                                    <div className="flex items-center gap-2 text-[#8FA0B8]">
+                                <div className="flex items-center justify-between gap-2">
+                                    <div className="flex items-center gap-1.5 text-[#8FA0B8]">
                                         <MapPin className="w-3.5 h-3.5" />
 
-                                        <span className="text-[10px] sm:text-[11px]">
-                                            LOCATION
-                                        </span>
+                                        <span>LOCATION</span>
                                     </div>
 
-                                    <span className="text-[#E6EDF7] text-[10px] sm:text-[11px] font-semibold text-right">
+                                    <span className="text-[#E6EDF7] font-semibold text-right">
                                         NCR, India
                                     </span>
                                 </div>
@@ -527,57 +544,43 @@ export default function Hero() {
                                     rounded-xl
                                     bg-[#34D399]/[0.06]
                                     border border-[#34D399]/20
-                                    p-3
+                                    px-3
+                                    py-2.5
                                     flex
                                     items-center
-                                    gap-3
+                                    gap-2.5
                                 "
                             >
-                                <div
-                                    className="
-                                        w-9
-                                        h-9
-                                        rounded-lg
-                                        bg-[#34D399]/10
-                                        flex
-                                        items-center
-                                        justify-center
-                                        shrink-0
-                                    "
-                                >
-                                    <ShieldCheck className="w-5 h-5 text-[#34D399]" />
-                                </div>
+                                <ShieldCheck className="w-4 h-4 text-[#34D399] shrink-0" />
 
                                 <div className="min-w-0">
-                                    <p className="text-[#34D399] text-[9px] sm:text-[10px] font-bold">
+                                    <p className="text-[#34D399] text-[9px] font-bold">
                                         CURRENT STATUS
                                     </p>
 
-                                    <p className="text-[#E6EDF7] text-[10px] sm:text-xs font-semibold mt-0.5">
-                                        Open to SDE Internships
+                                    <p className="text-[#E6EDF7] text-[10px] sm:text-xs font-semibold truncate">
+                                        Open to 2027 SDE Internships
                                     </p>
                                 </div>
                             </div>
 
                             <div
                                 className="
-                                    p-3
+                                    p-2.5
                                     rounded-xl
                                     bg-[#05070D]/80
                                     border border-[#1C2433]
-                                    space-y-2
+                                    space-y-1
                                 "
                             >
-                                <p className="text-[#67E8F9] text-[10px] sm:text-[11px] font-bold">
+                                <p className="text-[#67E8F9] text-[10px] font-bold">
                                     &gt; {systemProfile.command}
                                 </p>
 
-                                <p className="text-[#8FA0B8] text-[10px] sm:text-[11px] leading-relaxed font-sans">
-                                    B.TECH Computer Science &amp; Engineering
-                                    (AI/ML) @ IILM University, Greater Noida.
+                                <p className="text-[#8FA0B8] text-[10px] leading-snug font-sans">
+                                    IILM University, Greater Noida
                                 </p>
                             </div>
-
                         </motion.div>
                     </Tilt>
                 </div>

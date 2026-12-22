@@ -9,6 +9,7 @@ export interface Project {
     solution: string;
     impact?: string;
     features?: string[];
+    status?: 'IN_PROGRESS' | 'COMPLETED';
     github: string;
     demo?: string;
     featured: boolean;
@@ -129,6 +130,7 @@ export const projectsData: Project[] = [
             'Subscription & Plan Management',
             'Mission Support & Automated Email Notifications',
         ],
+        status: 'COMPLETED',
         github: 'https://github.com/ArpitVentures/orbiq-by-arpit',
         demo: 'https://orbiq-by-arpit.vercel.app',
         featured: true,
@@ -172,6 +174,7 @@ export const projectsData: Project[] = [
             'SQLite Persistence with SQLAlchemy & Alembic',
             'React-Based Financial Analytics Dashboard',
         ],
+        status: 'COMPLETED',
         github: 'https://github.com/ArpitVentures/Fraud-Shield',
         featured: true,
         backgroundImage: '/projects/financial-risk.png',
@@ -210,6 +213,7 @@ export const projectsData: Project[] = [
             '24 Passing Vitest Tests',
             'Security Analysis Dashboard',
         ],
+        status: 'COMPLETED',
         github: 'https://github.com/ArpitVentures/DevPulse-AI',
         demo: 'https://devpulse-ai-iz95.onrender.com',
         featured: true,
@@ -246,6 +250,7 @@ export const projectsData: Project[] = [
             'Real-Time PyQt6 Desktop Dashboard',
             'SQLite Session Analytics',
         ],
+        status: 'COMPLETED',
         github: 'https://github.com/ArpitVentures/focus-guard-vision',
         featured: false,
         backgroundImage: '/projects/focusguard.png',
@@ -278,6 +283,7 @@ export const projectsData: Project[] = [
             'Animated UI with Framer Motion',
             'Responsive Terminal-Inspired Interface',
         ],
+        status: 'COMPLETED',
         github: 'https://github.com/ArpitVentures/arpit-portfolio',
         demo: 'https://arpit-srivastava-real-portfolio.vercel.app/',
         featured: false,
@@ -312,10 +318,46 @@ export const projectsData: Project[] = [
             'Total Expense Calculation',
             'Persistent Storage using File Handling',
         ],
+        status: 'COMPLETED',
         github: 'https://github.com/ArpitVentures/Java-Expense-Tracker',
         featured: false,
         isFoundation: true,
         backgroundImage: '/projects/java-expense.png',
+        backgroundColor: '#0B1020',
+    },
+    {
+        id: 'dillidera',
+        title: 'DilliDera',
+        tagline:
+            'A roommate discovery and shared accommodation platform designed for Delhi NCR.',
+        category: 'Full-Stack',
+        tags: [
+            'Next.js',
+            'React',
+            'Java',
+            'PostgreSQL',
+        ],
+        shortDesc:
+            'An in-progress platform focused on transparent accommodation discovery, roommate compatibility, and Metro-connected living across Delhi NCR.',
+        problem:
+            'Finding suitable shared accommodation and compatible roommates can involve unclear costs, limited transparency, and lifestyle mismatches.',
+        solution:
+            'Started developing DilliDera with a focus on transparent property listings, lifestyle-based roommate compatibility, verification, and better communication.',
+        impact:
+            'Aims to make shared accommodation discovery more transparent and compatibility-driven across Delhi NCR.',
+        features: [
+            'Property Discovery & Metro Connectivity',
+            'Transparent Cost Breakdown',
+            'Roommate Vibe & Habit Matching',
+            'Verified Student / Bachelor Profiles',
+            'Lifestyle Compatibility Preferences',
+            'Real-Time Chat',
+            'Replacement Roommate Discovery',
+        ],
+        status: 'IN_PROGRESS',
+        github: 'https://github.com/ArpitVentures/DilliDera',
+        featured: false,
+        backgroundImage: '/projects/dillidera.png',
         backgroundColor: '#0B1020',
     },
 ];
@@ -346,6 +388,15 @@ export const journeyEvents: JourneyEvent[] = [
         description:
             'Worked across React, Node.js, FastAPI, Scikit-learn, computer vision, databases, and AI-powered security analysis to build practical applications.',
         cmd: '$ run --projects',
+        status: 'IN_PROGRESS',
+    },
+    {
+        year: '2027',
+        title: 'Building DilliDera',
+        subtitle: 'Roommate Discovery · Delhi NCR',
+        description:
+            'Developing a shared accommodation platform focused on transparent property discovery, lifestyle compatibility, and Metro-connected living across Delhi NCR.',
+        cmd: '$ build --dillidera',
         status: 'IN_PROGRESS',
     },
     {
