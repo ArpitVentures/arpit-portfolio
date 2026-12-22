@@ -388,7 +388,7 @@ export const journeyEvents: JourneyEvent[] = [
         description:
             'Worked across React, Node.js, FastAPI, Scikit-learn, computer vision, databases, and AI-powered security analysis to build practical applications.',
         cmd: '$ run --projects',
-        status: 'IN_PROGRESS',
+        status: 'COMPLETED',
     },
     {
         year: '2027',
