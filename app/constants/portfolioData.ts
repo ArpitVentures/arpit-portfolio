@@ -5,7 +5,7 @@ export interface Project {
     category: 'Full-Stack' | 'Backend' | 'AI / ML' | 'Computer Vision' | 'Java';
     tags: string[];
     shortDesc: string;
-    problem: string;
+    context: string;
     solution: string;
     impact?: string;
     features?: string[];
@@ -116,7 +116,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'A deployed productivity workspace featuring authentication, mission and task management, productivity analytics, subscription-related functionality, and automated issue reporting.',
-        problem:
+        context:
             'Managing tasks, priorities, deadlines, and productivity information across disconnected tools can make everyday work difficult to organize and monitor.',
         solution:
             'Developed a full-stack productivity workspace using React and Vite on the frontend and Node.js, Express, and MongoDB on the backend. Implemented JWT authentication, mission and task management, productivity analytics, subscription-related functionality, and a Mission Support system with automated administrative email notifications.',
@@ -159,7 +159,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'A team-built financial risk assessment platform combining transaction fraud detection and credit risk evaluation through separate Random Forest models.',
-        problem:
+        context:
             'Identifying potentially fraudulent transactions and assessing credit risk requires structured data processing and predictive models that can support consistent evaluation.',
         solution:
             'Led a four-member team in developing a financial risk assessment platform using separate Scikit-learn Random Forest models for transaction fraud detection and credit delinquency prediction. Engineered data preparation and evaluation pipelines across IEEE-CIS (590K+ transactions) and Give Me Some Credit (150K records), using chronological and stratified holdout strategies respectively. Integrated FastAPI inference services with a React analytics dashboard.',
@@ -197,7 +197,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'A developer-focused security platform combining custom static analysis, dependency auditing, live security research, and AI-generated remediation guidance.',
-        problem:
+        context:
             'Developers need to identify potentially vulnerable coding patterns, review dependency risks, and research security issues without relying on disconnected tools and manual investigation.',
         solution:
             'Built a full-stack security analysis platform with custom static security detectors, dependency auditing, GitHub public repository import, and local project uploads. Integrated Tavily Search API for live security intelligence and NVIDIA Nemotron through Nebius Token Factory for contextual explanations and remediation recommendations.',
@@ -236,7 +236,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'An offline desktop application that monitors attention using facial landmarks, blink analysis, drowsiness detection, and 3D head pose estimation.',
-        problem:
+        context:
             'Long screen-based work sessions can lead to reduced attention, while cloud-dependent monitoring approaches may introduce unnecessary privacy concerns.',
         solution:
             'Built a modular, multithreaded Python desktop application using MediaPipe Face Mesh, OpenCV, and PyQt6. Implemented EAR-based blink analysis, drowsiness detection, solvePnP-based 3D head pose estimation, and an interpretable priority-based focus engine with SQLite-backed session telemetry.',
@@ -271,7 +271,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'An interactive developer portfolio featuring project exploration, technology inspection, animated interfaces, and a responsive dark-themed design.',
-        problem:
+        context:
             'Static resume summaries provide limited opportunities for visitors to explore a developer’s projects, technical stack, and engineering work in detail.',
         solution:
             'Built a responsive portfolio using Next.js, React, and TypeScript with a terminal-inspired visual identity, interactive technology inspector, project detail views, category filtering, and Framer Motion transitions.',
@@ -305,7 +305,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'A modular Java console application for recording, organizing, filtering, and reviewing personal expenses with persistent file storage.',
-        problem:
+        context:
             'Recording and reviewing everyday expenses manually can become disorganized without structured records and simple category-based organization.',
         solution:
             'Built a menu-driven Java application using object-oriented design and a modular model-service-main structure. Used ArrayList for dynamic expense management and BufferedReader and FileWriter for persistent storage in a local text file.',
@@ -339,7 +339,7 @@ export const projectsData: Project[] = [
         ],
         shortDesc:
             'An in-progress platform focused on transparent accommodation discovery, roommate compatibility, and Metro-connected living across Delhi NCR.',
-        problem:
+        context:
             'Finding suitable shared accommodation and compatible roommates can involve unclear costs, limited transparency, and lifestyle mismatches.',
         solution:
             'Started developing DilliDera with a focus on transparent property listings, lifestyle-based roommate compatibility, verification, and better communication.',
@@ -356,6 +356,7 @@ export const projectsData: Project[] = [
         ],
         status: 'IN_PROGRESS',
         github: 'https://github.com/ArpitVentures/DilliDera',
+        demo: 'https://dilli-dera.vercel.app/',
         featured: false,
         backgroundImage: '/projects/dillidera.png',
         backgroundColor: '#0B1020',

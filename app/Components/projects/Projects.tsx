@@ -19,7 +19,6 @@ import { projectsData, Project } from '../../constants/portfolioData';
 type CategoryType =
     | 'All'
     | 'Full-Stack'
-    | 'Backend'
     | 'AI / ML'
     | 'Computer Vision'
     | 'Java';
@@ -114,7 +113,6 @@ export default function Projects() {
                             [
                                 'All',
                                 'Full-Stack',
-                                'Backend',
                                 'AI / ML',
                                 'Computer Vision',
                                 'Java',
@@ -227,6 +225,12 @@ export default function Projects() {
                                         <span className="shrink-0 text-[8px] sm:text-[9px] font-mono font-bold text-[#38BDF8] bg-[#38BDF8]/10 px-1.5 sm:px-2 py-0.5 rounded border border-[#38BDF8]/20 flex items-center gap-1">
                                             <Layers className="w-2.5 h-2.5" />
                                             FOUNDATION
+                                        </span>
+                                    )}
+
+                                    {project.status === 'IN_PROGRESS' && (
+                                        <span className="shrink-0 text-[8px] sm:text-[9px] font-mono font-bold text-emerald-400 bg-emerald-400/10 px-1.5 sm:px-2 py-0.5 rounded border border-emerald-400/20">
+                                            IN PROGRESS
                                         </span>
                                     )}
                                 </div>
@@ -532,8 +536,8 @@ export default function Projects() {
                                             }
                                             `}
                                         >
-                                            <span className="font-mono text-[9px] sm:text-[10px] text-red-400 font-bold tracking-wider uppercase block">
-                                                🔴 THE PROBLEM
+                                            <span className="font-mono text-[9px] sm:text-[10px] text-[#38BDF8] font-bold tracking-wider uppercase block">
+                                                🔵 CONTEXT
                                             </span>
 
                                             <p
@@ -547,7 +551,7 @@ export default function Projects() {
                                                 }
                                                 `}
                                             >
-                                                {selectedProject.problem}
+                                                {selectedProject.context}
                                             </p>
                                         </div>
 

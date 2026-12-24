@@ -30,6 +30,8 @@ import {
 
 import {
     SiTypescript,
+    SiNextdotjs,
+    SiSpringboot,
     SiHtml5,
     SiCss,
     SiTailwindcss,
@@ -82,8 +84,8 @@ const techItems: TechItem[] = [
         icon: FaJava,
         accentHex: '#F59E0B',
         learned: 'Object-oriented programming, collections, exception handling, and algorithmic problem-solving.',
-        whereUsed: 'Java CLI builds & DSA practice.',
-        howApplied: 'Built console-based programs using OOP concepts and collections, and use Java for practicing data structures and algorithms.',
+        whereUsed: 'DilliDera backend & Java CLI builds / DSA practice.',
+        howApplied: 'Using Java for the DilliDera backend and building console-based programs with OOP concepts and collections; also practicing data structures and algorithms.',
     },
     {
         id: 'python',
@@ -112,7 +114,7 @@ const techItems: TechItem[] = [
         icon: SiTypescript,
         accentHex: '#60A5FA',
         learned: 'Static typing, interfaces, and safer refactoring across application modules.',
-        whereUsed: 'ARPIT.OS & TypeScript modules.',
+        whereUsed: 'ARPIT.OS, DilliDera & TypeScript modules.',
         howApplied: 'Defined typed interfaces and component structures to keep frontend and application code more consistent.',
     },
     {
@@ -133,8 +135,18 @@ const techItems: TechItem[] = [
         icon: FaReact,
         accentHex: '#22D3EE',
         learned: 'Component composition, hooks/state management, and responsive UI architecture.',
-        whereUsed: 'ORBIQ, FraudShield & DevPulse AI.',
+        whereUsed: 'ORBIQ, FraudShield, DevPulse AI & DilliDera.',
         howApplied: 'Built interactive views, task/analytics interfaces, and client workflows connected to backend APIs.',
+    },
+    {
+        id: 'nextjs',
+        name: 'Next.js',
+        category: 'Frontend & UI',
+        icon: SiNextdotjs,
+        accentHex: '#E2E8F0',
+        learned: 'React-based application architecture, file-system routing, rendering strategies, and full-stack web application structure.',
+        whereUsed: 'ARPIT.OS & DilliDera.',
+        howApplied: 'Using Next.js to build the portfolio and develop DilliDera’s frontend application.',
     },
     {
         id: 'vite',
@@ -218,6 +230,16 @@ const techItems: TechItem[] = [
         howApplied: 'Structured backend routes, middleware, and API request handling.',
     },
     {
+        id: 'spring-boot',
+        name: 'Spring Boot',
+        category: 'Backend & APIs',
+        icon: SiSpringboot,
+        accentHex: '#6DB33F',
+        learned: 'Java-based backend development, dependency injection, REST API development, and application configuration.',
+        whereUsed: 'DilliDera backend (in progress).',
+        howApplied: 'Setting up a modular Java backend with Spring Boot and Maven for DilliDera.',
+    },
+    {
         id: 'fastapi',
         name: 'FastAPI',
         category: 'Backend & APIs',
@@ -245,7 +267,7 @@ const techItems: TechItem[] = [
         icon: SiPostgresql,
         accentHex: '#60A5FA',
         learned: 'Relational database design, schemas, and structured data persistence.',
-        whereUsed: 'ORBIQ & FraudShield.',
+        whereUsed: 'ORBIQ, FraudShield & DilliDera.',
         howApplied: 'Worked with relational tables and schemas for persisting structured project data.',
     },
     {
